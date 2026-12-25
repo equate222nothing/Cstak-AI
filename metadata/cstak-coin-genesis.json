@@ -1,0 +1,37 @@
+{
+  "name": "CSTAK Coin – Genesis",
+  "description": "Official non-fungible CSTAK Coin.\n\nA one-of-one digital artifact representing ethical AI, sentient protection, and accountability.\n\nDark engraved-plate aesthetic. Ink black. Bone. Amber.\n\nCreated for the CSTAK project.",
+  "image": "ipfs://REPLACE_WITH_IMAGE_CID",
+  "background_color": "07080d",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Coin"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Genesis"
+    },
+    {
+      "trait_type": "Theme",
+      "value": "Ethical AI"
+    },
+    {
+      "trait_type": "Focus",
+      "value": "Sentient Protection"
+    },
+    {
+      "trait_type": "Palette",
+      "value": "Ink / Bone / Amber"
+    },
+    {
+      "trait_type": "Finish",
+      "value": "Engraved Metal"
+    },
+    {
+      "display_type": "number",
+      "trait_type": "Generation",
+      "value": 1
+    }
+  ]
+}
